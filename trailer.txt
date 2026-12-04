@@ -18,3 +18,4 @@ git checkout -f (force checkout for remove the last or mid edited words)
 git remote -v
 git push -u 
 ######################################################################
+next step in add branch trailer2.txt
