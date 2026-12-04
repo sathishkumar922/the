@@ -16,4 +16,5 @@ git checkout
 git checkout main
 git checkout -f (force checkout for remove the last or mid edited words)
 git remote -v
+git push -u 
 ######################################################################
