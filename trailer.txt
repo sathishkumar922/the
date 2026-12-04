@@ -15,3 +15,4 @@ wq is command which get outside of the git terminal
 git checkout
 git checkout main
 git checkout -f (force checkout for remove the last or mid edited words)
+git remote -v
