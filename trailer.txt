@@ -1,0 +1,17 @@
+hi i'm sathish kumar from Tirupur
+so fine
+ 
+git --version
+git config --global user.name 'sathishkumar922'
+git config --global user.email 'sathishkumar912001@gmail.com'
+git config --global init.defaultbranch main
+git init
+git status
+git add trailer.txt
+git commit -m 'message me'
+git log 
+git add .
+wq is command which get outside of the git terminal
+git checkout
+git checkout main
+git checkout -f (force checkout for remove the last or mid edited words)
